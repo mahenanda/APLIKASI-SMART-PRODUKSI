@@ -1,0 +1,5 @@
+Pillow
+matplotlib
+pygame
+pyserial
+requests
